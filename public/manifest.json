@@ -1,0 +1,17 @@
+{
+  "name": "반도체 8공정 알기",
+  "short_name": "8공정",
+  "description": "반도체의 핵심 8대 공정을 알기 쉽게 설명합니다.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#050505",
+  "theme_color": "#3b82f6",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3673/3673273.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
